@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.sadesguy.plasmomacmicfix.mixin",
+  "plugin": "dev.sadesguy.plasmomacmicfix.PlasmoMacMicFixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "JavaxInputDeviceMixin",
+    "DevicesTabWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

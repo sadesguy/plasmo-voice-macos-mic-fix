@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Implementation-Title: Plasmo Voice 2.0.9 macOS Mic Fix
+Implementation-Version: 1.0.0
+Built-For-Minecraft: 1.20.4
+Built-For-Plasmo-Voice: 2.0.9
+

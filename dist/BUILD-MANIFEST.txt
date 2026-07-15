@@ -1,0 +1,11 @@
+artifact=plasmo-macos-mic-fix-1.0.0.jar
+artifact.sha256=e9f38196f6bfbf702f2af417bcbe208c5f4a3cccf9a9cc99b260c0df400c84bc
+sources=plasmo-macos-mic-fix-1.0.0-sources.jar
+sources.sha256=a5c92a168ef5264ad79f2dc54ee8fb3e7f9acbe04433acdc04468ff9074cebbc
+target.minecraft=1.20.4
+target.fabric_loader=>=0.15.0
+target.plasmovoice=2.0.9
+target.plasmovoice.sha256=bac13b41dab014ae24abcd4ac845754fb629406f0adfc553e908810e01efc508
+compiler=javac 17.0.15
+upstream.close_fix=https://github.com/plasmoapp/plasmo-voice/commit/626101f31f9530bb9f63eb80eb9bc2d1f2a949ce
+upstream.replace_order_fix=https://github.com/plasmoapp/plasmo-voice/commit/56fbe69a565764fd58292a8874c9b64347dddc7b
