@@ -1,7 +1,7 @@
 artifact=plasmo-macos-mic-fix-1.0.0.jar
-artifact.sha256=e9f38196f6bfbf702f2af417bcbe208c5f4a3cccf9a9cc99b260c0df400c84bc
+artifact.sha256=47c78f96cc67ab89059ace44657a4eedb93a8259bbae0e6ec2f27440ca90d29a
 sources=plasmo-macos-mic-fix-1.0.0-sources.jar
-sources.sha256=a5c92a168ef5264ad79f2dc54ee8fb3e7f9acbe04433acdc04468ff9074cebbc
+sources.sha256=1046c790abf94fd746245ed7ba4477176be7f3bb91ac211d350f8f1e9334ec85
 target.minecraft=1.20.4
 target.fabric_loader=>=0.15.0
 target.plasmovoice=2.0.9

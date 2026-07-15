@@ -123,7 +123,7 @@ rm -f "$artifact" "$sources_artifact"
 (
   cd "$root"
   "$jar_tool" --create --file "$sources_artifact" \
-    src rpm-macos README.md CHANGELOG.md LICENSE build.zsh MANIFEST.MF
+    src rpm-macos README.md README.ru.md CHANGELOG.md LICENSE build.zsh MANIFEST.MF
 )
 
 artifact_sha=$(shasum -a 256 "$artifact" | awk '{print $1}')
