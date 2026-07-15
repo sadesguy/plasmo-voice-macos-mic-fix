@@ -9,22 +9,21 @@ import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 import java.util.List;
 import java.util.Set;
 
-/** Enables the patch only inside RPM RolePlay with the audited Plasmo version. */
+/** Enables the patch only with the audited Plasmo Voice version. */
 public final class PlasmoMacMicFixMixinPlugin implements IMixinConfigPlugin {
 
     private boolean enabled;
 
     @Override
     public void onLoad(String mixinPackage) {
-        boolean rpmLauncher = System.getProperty("app.launcher.rpm") != null;
         String plasmoVersion = FabricLoader.getInstance()
                 .getModContainer("plasmovoice")
                 .map(ModContainer::getMetadata)
                 .map(metadata -> metadata.getVersion().getFriendlyString())
                 .orElse("");
 
-        enabled = rpmLauncher && plasmoVersion.equals("2.0.9");
-        if (rpmLauncher && !enabled) {
+        enabled = plasmoVersion.equals("2.0.9");
+        if (!enabled) {
             System.err.printf(
                     "[Plasmo macOS mic fix] Disabled: expected Plasmo Voice 2.0.9, found %s%n",
                     plasmoVersion.isEmpty() ? "none" : plasmoVersion

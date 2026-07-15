@@ -1,5 +1,5 @@
 *.jar binary
-*.zsh text eol=lf
+*.sh text eol=lf
 *.java text eol=lf
 *.json text eol=lf
 *.md text eol=lf

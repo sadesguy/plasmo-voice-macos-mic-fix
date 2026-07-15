@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "id": "plasmo_macos_mic_fix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Plasmo Voice 2.0.9 macOS Mic Fix",
-  "description": "Backports two Java Sound input-device lifecycle fixes for RPM RolePlay without replacing Plasmo Voice.",
+  "description": "Backports two Java Sound input-device lifecycle fixes for Plasmo Voice 2.0.9 on macOS.",
   "authors": [
     "sadesguy"
   ],
   "contact": {
-    "issues": "https://github.com/plasmoapp/plasmo-voice/issues/524"
+    "issues": "https://github.com/sadesguy/plasmo-voice-macos-mic-fix/issues"
   },
   "license": "MIT",
   "environment": "client",
@@ -17,6 +17,8 @@
   ],
   "depends": {
     "fabricloader": ">=0.15.0",
-    "java": ">=17"
+    "minecraft": "1.20.4",
+    "java": ">=17",
+    "plasmovoice": "2.0.9"
   }
 }
