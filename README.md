@@ -1,5 +1,7 @@
 # Plasmo Voice 2.0.9 macOS Mic Fix
 
+English | [Русский](README.ru.md)
+
 Unofficial client-only Fabric Mixin hotfix for Minecraft `1.20.4` and the
 Plasmo Voice `2.0.9` embedded in RPM RolePlay.
 
